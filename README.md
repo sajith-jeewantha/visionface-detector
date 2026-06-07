@@ -14,7 +14,8 @@ A Python and OpenCV-based face detection system for images, videos, and live web
 ## Technologies Used
 
 * Python 3.14
-* OpenCV 4.13
+* OpenCV 4.13.0.92
+* Numpy 2.4.6
 
 ## Project Structure
 
@@ -28,7 +29,7 @@ visionface-detector/
 ├── videos/
 │
 ├── src/
-    ├── detector.py
+│   ├── detector.py
 │   ├── image_detector.py
 │   ├── video_detector.py
 │   └── webcam_detector.py
@@ -45,6 +46,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/sajith-jeewantha/visionface-detector.git
+
 cd visionface-detector
 ```
 
